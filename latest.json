@@ -1,8 +1,8 @@
 {
-  "version": "1.3.6",
-  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.3.6/AccountBalanceMonitor-Setup-1.3.6-win-x64.exe",
-  "sha256": "610d06c6dbb2cabd13ecf84486268f0bbc6257131e20a6d77a4ecac3c8df0fdb",
-  "size": 68193956,
-  "releaseNotes": "立即检测现在会先刷新全部启用的浏览器页面，再读取最新余额，避免使用刷新前的旧页面数据。",
+  "version": "1.3.7",
+  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.3.7/AccountBalanceMonitor-Setup-1.3.7-win-x64.exe",
+  "sha256": "893a45359c768fc3c5e524027714dfaa7f41ca75aec17f5b811eea80186ec891",
+  "size": 68195513,
+  "releaseNotes": "修复点击告警中心时的索引越界异常；定时检测和立即检测都会先刷新所有启用环境的浏览器页面，再读取最新余额。",
   "mandatory": false
 }
