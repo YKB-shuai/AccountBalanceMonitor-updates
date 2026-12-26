@@ -1,8 +1,8 @@
 {
-  "version": "1.3.5",
-  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.3.5/AccountBalanceMonitor-Setup-1.3.5-win-x64.exe",
-  "sha256": "8e1805e682b78f34cb61008f84b8879916bf7e86167821bbf59984a42a4687a6",
-  "size": 68195004,
-  "releaseNotes": "投放账号 ID 改为纯手动输入，空白时显示请手动输入，后台扫描结果不会覆盖用户填写内容。",
+  "version": "1.3.6",
+  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.3.6/AccountBalanceMonitor-Setup-1.3.6-win-x64.exe",
+  "sha256": "610d06c6dbb2cabd13ecf84486268f0bbc6257131e20a6d77a4ecac3c8df0fdb",
+  "size": 68193956,
+  "releaseNotes": "立即检测现在会先刷新全部启用的浏览器页面，再读取最新余额，避免使用刷新前的旧页面数据。",
   "mandatory": false
 }
