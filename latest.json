@@ -1,8 +1,8 @@
 {
-  "version": "1.3.4",
-  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.3.4/AccountBalanceMonitor-Setup-1.3.4-win-x64.exe",
-  "sha256": "cb98d5396a88c4105739c31fd15d11160d37c39c4092483da38d79e2f6eb44b5",
-  "size": 68195130,
-  "releaseNotes": "修复部分电脑无法展开聚光账号菜单导致投放账号 ID 待读取的问题，兼容 account_btn 按钮并增强页面属性解析。保留主界面检查更新和手动输入功能。",
+  "version": "1.3.5",
+  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.3.5/AccountBalanceMonitor-Setup-1.3.5-win-x64.exe",
+  "sha256": "8e1805e682b78f34cb61008f84b8879916bf7e86167821bbf59984a42a4687a6",
+  "size": 68195004,
+  "releaseNotes": "投放账号 ID 改为纯手动输入，空白时显示请手动输入，后台扫描结果不会覆盖用户填写内容。",
   "mandatory": false
 }
