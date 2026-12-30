@@ -1,8 +1,8 @@
 {
-  "version": "1.3.7",
-  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.3.7/AccountBalanceMonitor-Setup-1.3.7-win-x64.exe",
-  "sha256": "893a45359c768fc3c5e524027714dfaa7f41ca75aec17f5b811eea80186ec891",
-  "size": 68195513,
-  "releaseNotes": "修复点击告警中心时的索引越界异常；定时检测和立即检测都会先刷新所有启用环境的浏览器页面，再读取最新余额。",
+  "version": "1.5.10",
+  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.5.10/AccountBalanceMonitor-Setup-1.5.10-win-x64.exe",
+  "sha256": "7f2fc0de7ad6c4c21a7db274664fa9268310a618d61623bc75c5fef25a10a54f",
+  "size": 68212248,
+  "releaseNotes": "修复复制登录邮箱时连同整行数据一起粘贴的问题。总览和历史存档中，按 Ctrl+C 复制当前单元格的纯文本。编辑时如已选中部分文字，只复制选中内容。右键账号行可选“复制登录邮箱”或“复制整行”。",
   "mandatory": false
 }
