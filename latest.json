@@ -1,8 +1,8 @@
 {
-  "version": "1.6.2",
-  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.6.2/AccountBalanceMonitor-Setup-1.6.2-win-x64.exe",
-  "sha256": "61ca1570d3553cf2d7927d63877e385da6dd7feee9cf9104c3d49cb2196055d4",
-  "size": 68262521,
-  "releaseNotes": "数据分析新增互动量和平均互动成本，支持账号汇总、每日明细、环比及自选双指标趋势。升级后会在本机自动补齐已登录账号自 2026 年 7 月 1 日起的推广记录。跨日期或账号的平均互动成本按总消费除以总互动量计算，零互动时显示横线。保留原账号配置、余额和存档。",
+  "version": "1.6.3",
+  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.6.3/AccountBalanceMonitor-Setup-1.6.3-win-x64.exe",
+  "sha256": "c79cfd84b6fa912ff5a343c8541096aabd0287d8286184cbcb00953780e0309b",
+  "size": 68262256,
+  "releaseNotes": "数据分析页在「本月」两侧新增「上个月」和「下个月」。可按自然月连续切换，环比、趋势和明细同步更新，保留已选账号、趋势指标和显示方式。跨月日期以结束日期所在月为准，最早可查看 2026 年 7 月，本月截至今天。",
   "mandatory": false
 }
