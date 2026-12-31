@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.6.0/AccountBalanceMonitor-Setup-1.6.0-win-x64.exe",
-  "sha256": "f83ce7c9fd5ce9bfc037ea26f9d5f455bce9bb991faf8c646afc206acef8bad9",
-  "size": 68251446,
-  "releaseNotes": "新增数据分析，默认查看今天，可按账号或全部汇总，自选日期、查看环比和双指标日周月趋势。已登录账号在本机后台补齐 2026 年 7 月 1 日以来可用的聚光推广数据，历史余额仅来自本机有效记录。支持手机号或邮箱添加账号，修复按钮遮挡、浏览器空白页及历史日期影响当日监控的问题。每台电脑独立同步，保留原账号设置与历史存档。",
+  "version": "1.6.1",
+  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.6.1/AccountBalanceMonitor-Setup-1.6.1-win-x64.exe",
+  "sha256": "bcf2b47758467c62f47bee82caa9983f2c8a163d77e01c46a36e477208919c05",
+  "size": 68261726,
+  "releaseNotes": "数据分析支持从聚光账户流水核实历史余额。按业务日核对现金、返货、转账和扣款，核实后显示日终余额，今天保留实时监控。无流水且无法核实的日期不推算，保留已有监控存档。悬停余额可查看数据来源。每台电脑使用本机登录状态独立同步。",
   "mandatory": false
 }
