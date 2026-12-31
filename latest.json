@@ -1,8 +1,8 @@
 {
-  "version": "1.6.3",
-  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.6.3/AccountBalanceMonitor-Setup-1.6.3-win-x64.exe",
-  "sha256": "c79cfd84b6fa912ff5a343c8541096aabd0287d8286184cbcb00953780e0309b",
-  "size": 68262256,
-  "releaseNotes": "数据分析页在「本月」两侧新增「上个月」和「下个月」。可按自然月连续切换，环比、趋势和明细同步更新，保留已选账号、趋势指标和显示方式。跨月日期以结束日期所在月为准，最早可查看 2026 年 7 月，本月截至今天。",
+  "version": "1.6.4",
+  "downloadUrl": "https://github.com/YKB-shuai/AccountBalanceMonitor-updates/releases/download/v1.6.4/AccountBalanceMonitor-Setup-1.6.4-win-x64.exe",
+  "sha256": "dec940a3c8473c95825fbb1a2e054670ab6dbde136ddbbd32b737b7829c17cee",
+  "size": 68275010,
+  "releaseNotes": "总览新增可关闭的智能读取，优先核对聚光资金与当日报表，网页备用。短时失败自动重试，当天旧数据标注时间，异常账号定向补查，减少重复提醒。",
   "mandatory": false
 }
